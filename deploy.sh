@@ -8,4 +8,4 @@ npm ci
 npx vite build
 
 sudo rsync -av --delete \
-    dist/ /var/www/yourdomain.com/dist/
+    dist/ /var/www/rsabras.dev/dist/
